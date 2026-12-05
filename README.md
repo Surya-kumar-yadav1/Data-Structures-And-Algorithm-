@@ -39,12 +39,6 @@ Problems are organized to make solutions easy to find and review.
 
 ```text
 POTD/
-├── Arrays/
-├── Strings/
-├── Binary_Search/
-├── Dynamic_Programming/
-├── Graphs/
-├── Trees/
 └── README.md
 ```
 
